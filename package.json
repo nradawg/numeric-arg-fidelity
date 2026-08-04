@@ -1,0 +1,22 @@
+{
+  "name": "numeric-arg-fidelity",
+  "version": "0.1.0",
+  "description": "Parse and validate numeric tool arguments on the literal text instead of the float64, so an id, a price or a bound is never checked against a value JSON.parse already changed.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": { "build": "tsc", "prepack": "npm run build", "test": "vitest run" },
+  "keywords": ["tool-use", "llm", "json-schema", "precision", "float64", "bigint", "validation", "agents"],
+  "author": "Nick Raddon",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/nradawg/numeric-arg-fidelity.git" },
+  "engines": { "node": ">=18" },
+  "devDependencies": { "typescript": "^5.5.0", "vitest": "^2.0.0" }
+}
